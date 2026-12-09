@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi! I'm a Python Developer
 
-<!--
-**amirmahdimehrpuor1994-oss/amirmahdimehrpuor1994-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎮 Mystery Escape Game
+
+A Python-based text adventure game where players explore rooms, collect items, solve puzzles, and discover different endings.
+
+**Features:**
+- Multiple rooms
+- Inventory system
+- Hint system
+- Score system
+- Multiple endings
+
+**Language:** Python
+
+**Latest Version:** 1.1.0
+
+🔗 [View Repository](https://github.com/amirmahdimehrpuor1994-oss/mystery_escape_game)
